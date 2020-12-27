@@ -1,5 +1,5 @@
 * [Home/About](home)
 * [Features](features)
-  * [Titles/Actionbars](titles-actionbars)
+  * [Titles/Actionbars](actionbars-titles)
   * [Chat](chat)
   * [Layouts](layouts)
