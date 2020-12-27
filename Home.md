@@ -1,3 +1,4 @@
+# About
 Hey you!
 
 I'm making an addon based on community ideas that NEZNAMY feel are outside the scope and specification for TAB. Like titles, actionbars or even the chat...
