@@ -1,4 +1,10 @@
 # Features
+Status:
+:green_circle: Done
+:yellow_circle: Missing things/Bugs
+:red_circle: Not available yet/very WIP
+
+Oh and also, if you use the addon, react with the numbers of the features you use :slight_smile:
 
 ## 🟢 Hide/Show/Toggle nametags
 `Description:` Hide, show, or toggle a player's nametag  
