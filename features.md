@@ -1,9 +1,10 @@
 # Features
-All features available in the plugin! Note that some aren't available on Bungee, such as the Hide nametags on Sneak and Nametag In Range features.
+All features available in the plugin! Note that some aren't available on Bungee, such as the Hide nametags on Sneak and Nametag In Range features.  
 Status:  
 * :green_circle: Done  
 * :yellow_circle: Missing things/Bugs  
-* :red_circle: Not available yet/very WIP  
+* :red_circle: Not available yet/very WIP
+
 You can also check their status on [my Trello board](https://trello.com/b/D1wEzwuu)!
 
 ## :green_circle: Hide/Show/Toggle nametags
