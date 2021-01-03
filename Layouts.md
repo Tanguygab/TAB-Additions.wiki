@@ -1,3 +1,5 @@
+this page is still being worked on (thank my browser who closed itself while I was almost finished and who didn't save anything of what I wrote ;-;)
+
 # Layouts
 ## Enabling
 First, enable the feature in the main config.yml file
@@ -67,7 +69,7 @@ layouts:
           condition: "staff"
           vertical: true
 ```
-
+In the default example page
 
 
 ## Displaying
