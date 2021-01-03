@@ -16,6 +16,7 @@ Then we add a shape and a slots section.
 The shape section is how you display your slots, and slots section is where you define those slots.
 
 ### Shape
+```yml
     shape:
       - '- Welcome PlayerName -'
       - '&m &m &m &m'
