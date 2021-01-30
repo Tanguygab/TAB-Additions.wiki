@@ -58,8 +58,8 @@ To display layouts, you have set `default-layout` to the one you want to be disp
 Then define a `condition: <conditionFromPremiumConfig>` and set that layout's `if-condition-not-met` to the layout with the priority right below, and continue this same operation until you get to the last one.  
 This is the exact same behavior as Scoreboards
 
-### Custom Heads
-## MineSkin
+## Custom Heads
+### MineSkin
 BTLP's balance.png: `510604280`  
 BTLP's clock.png: `2053951237`  
 BTLP's server.png: `604037953`  
