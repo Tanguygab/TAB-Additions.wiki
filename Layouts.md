@@ -57,3 +57,12 @@ Then use - in your shape where you don't want any text.
 To display layouts, you have set `default-layout` to the one you want to be displayed with the highest priority.  
 Then define a `condition: <conditionFromPremiumConfig>` and set that layout's `if-condition-not-met` to the layout with the priority right below, and continue this same operation until you get to the last one.  
 This is the exact same behavior as Scoreboards
+
+### Custom Heads
+## MineSkin
+BTLP's balance.png: 510604280
+BTLP's clock.png: 2053951237
+BTLP's server.png: 604037953
+BTLP's ping.png: 796704708
+BTLP's players.png: 1160612233
+BTLP's rank.png: 527763880
