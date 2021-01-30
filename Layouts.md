@@ -76,9 +76,9 @@ Dark Green: `588254656`
 Dark Purple: `2061328517`  
 Dark Red: `924139093`  
 Gold: `1074335506`  
-Gray: ``  
-Green: ``  
-Pink: ``  
-Red: ``  
-White: ``  
-Yellow: ``
+Gray: `745109047`  
+Green: `224445819`  
+Pink: `1818936290`  
+Red: `1160568696`  
+White: `1105851698`  
+Yellow: `1307755006`
