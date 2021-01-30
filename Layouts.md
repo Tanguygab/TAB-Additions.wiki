@@ -66,3 +66,19 @@ BTLP's server.png: `604037953`
 BTLP's ping.png: `796704708`  
 BTLP's players.png: `1160612233`  
 BTLP's rank.png: `527763880`  
+Aqua: `1749359849`  
+Black: `1551047136`  
+Blue: `1870064311`  
+Dark Aqua: `1893783461`  
+Dark Blue: `899643609`  
+Dark Gray: `383747683`  
+Dark Green: `588254656`  
+Dark Purple: `2061328517`  
+Dark Red: `924139093`  
+Gold: `1074335506`  
+Gray: ``  
+Green: ``  
+Pink: ``  
+Red: ``  
+White: ``  
+Yellow: ``
