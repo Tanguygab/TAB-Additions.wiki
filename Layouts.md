@@ -60,9 +60,9 @@ This is the exact same behavior as Scoreboards
 
 ### Custom Heads
 ## MineSkin
-BTLP's balance.png: 510604280
-BTLP's clock.png: 2053951237
-BTLP's server.png: 604037953
-BTLP's ping.png: 796704708
-BTLP's players.png: 1160612233
-BTLP's rank.png: 527763880
+BTLP's balance.png: `510604280`  
+BTLP's clock.png: `2053951237`  
+BTLP's server.png: `604037953`  
+BTLP's ping.png: `796704708`  
+BTLP's players.png: `1160612233`  
+BTLP's rank.png: `527763880`  
