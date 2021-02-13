@@ -46,11 +46,13 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 `Note 1:` Set to 0 to disable the feature.  
 `Note 2:` **Bukkit only**
 
-## :green_circle: Tablist Names Radius
+## :yellow_circle: Tablist Names Radius
 `Description:` Define the amount of blocks needed to show players' names in tablist.  
 `Usage:` Set `features.tablist-names-radius: #` in your config with # being a number.  
 `Note 1:` Set to 0 to disable the feature.  
-`Note 2:` **Bukkit only**
+`Note 2:` You can't set a radius below 100 blocks
+`Note 3:` **Bukkit only**
+`Note 4:` **This feature is still a bit buggy and may make players entirely hidden!**
 
 ## :green_circle: Real Fake Players
 `Description:` You can add fake players in the tablist. You can define the fake player's display name, latency (ping bar), skin, prefix, suffix and group. The group will be used to take the tabprefix and tabsuffix from TAB's config and apply them to the fakeplayer
