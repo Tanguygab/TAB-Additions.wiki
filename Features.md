@@ -55,7 +55,7 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 ## :green_circle: Real Fake Players
 `Description:` You can add fake players in the tablist. You can define the fake player's display name, latency (ping bar), skin, prefix, suffix and group. The group will be used to take the tabprefix and tabsuffix from TAB's config and apply them to the fakeplayer
 `Note 1:` If you define a prefix and suffix to the fake player, they will override the properties taken from the group.
-`Note 2:` This feature isnn't compatible with the Layout feature
+`Note 2:` This feature isn't compatible with the Layout feature
 
 ## :green_circle: TAB's PAPI placeholders on Bungee
 Usage: Install TAB and TAB-Additions on BungeeCord, then put the modified version of the BukkitBridge on your Spigot servers (you can find it in the files of the 1.4.3 release of my addon) then you can use %btab_...%
