@@ -50,8 +50,8 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 `Description:` Define the amount of blocks needed to show players' names in tablist.  
 `Usage:` Set `features.tablist-names-radius: #` in your config with # being a number.  
 `Note 1:` Set to 0 to disable the feature.  
-`Note 2:` You can't set a radius below 100 blocks
-`Note 3:` **Bukkit only**
+`Note 2:` You can't set a radius below 100 blocks  
+`Note 3:` **Bukkit only**  
 `Note 4:` **This feature is still a bit buggy and may make players entirely hidden!**
 
 ## :green_circle: Real Fake Players
