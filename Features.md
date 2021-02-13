@@ -31,11 +31,11 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 `Usage:` Set `features.chat: true` in your config.  
 `NOTE:` This feature is extremely WIP, I barely worked on it yet, if you wish to use it anyways, be aware that you can only change the text of the _OTHER_ format in your file for the moment
 
-## :yellow_circle: Placeholders
+## :green_circle: Placeholders
 `Description` Register placeholders for PlaceholderAPI  
 `Usage:` %tabadditions_tag_visible% (returns yes/no if nametag is visible or not)
 
-## :yellow_circle: Organized Playerlist/Layout
+## :green_circle: Organized Playerlist/Layout
 `Description:` Adds fake players in your tablist which you can customize with custom text and heads!  
 `Usage:` Set `features.layout: true` in your config then start configuring your layouts.yml file! [More info](layouts)  
 `Note:` This feature is only available if the premium version of TAB is loaded, it won't work otherwise. I chose to do that because NEZ also wanted to do it but for premium users, and I think he deserves to be supported like he provide support for you =)
@@ -45,3 +45,18 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 `Usage:` Set `features.nametag-in-range: #` in your config with # being a number.  
 `Note 1:` Set to 0 to disable the feature.  
 `Note 2:` **Bukkit only**
+
+## :green_circle: Tablist Names Radius
+`Description:` Define the amount of blocks needed to show players' names in tablist.  
+`Usage:` Set `features.tablist-names-radius: #` in your config with # being a number.  
+`Note 1:` Set to 0 to disable the feature.  
+`Note 2:` **Bukkit only**
+
+## :green_circle: Real Fake Players
+`Description:` You can add fake players in the tablist. You can define the fake player's display name, latency (ping bar), skin, prefix, suffix and group. The group will be used to take the tabprefix and tabsuffix from TAB's config and apply them to the fakeplayer
+`Note 1:` If you define a prefix and suffix to the fake player, they will override the properties taken from the group.
+`Note 2:` This feature isnn't compatible with the Layout feature
+
+## :green_circle: TAB's PAPI placeholders on Bungee
+Usage: Install TAB and TAB-Additions on BungeeCord, then put the modified version of the BukkitBridge on your Spigot servers (you can find it in the files of the 1.4.3 release of my addon) then you can use %btab_...%
+Note: Obviously, as there is no Unlimited Nametag Mode on Bungee yet, %btab_ntpreview% will always return Disabled
