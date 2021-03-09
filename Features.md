@@ -45,7 +45,7 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 `Note 1:` Set to 0 to disable the feature.  
 `Note 2:` **Bukkit only**
 
-## :yellow_circle: Tablist Names Radius
+## :green_circle: Tablist Names Radius
 `Description:` Define the amount of blocks needed to show players' names in tablist.  
 `Usage:` Set `features.tablist-names-radius: #` in your config with # being a number.  
 `Note 1:` Set to 0 to disable the feature.  
