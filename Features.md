@@ -26,7 +26,7 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 `Usage:` Set `features.actionbars: true` in your config then use `/tab+ actionbar <bar> [player]`  
 `Note:` You can add a `actionbar` property to players within your TAB config to display the specified actionbar on join.
 
-## :blue_circle: Chat
+## :large_blue_circle: Chat
 `Description:` Customize your players' chat messages !  
 `Usage:` Set `features.chat: true` in your config.  
 
