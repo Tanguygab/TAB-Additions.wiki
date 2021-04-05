@@ -38,8 +38,9 @@ Then we add a `components` section. This is what will be displayed in the chat.
 ```
 In this section, you can add multiple components which have each of them a text, a hover message, and a suggested msg/command.  
 the hover and suggest properties are optional, you just need the text.
-In the example above, the output in chat would be `<your chatprefix here><your name here><your chatsuffix here> » <your message>` and when you hover the chatprefix, you get `Prefix hover`, for the name, you get ```
+In the example above, the output in chat would be `<your chatprefix here><your name here><your chatsuffix here> » <your message>` and when you hover the chatprefix, you get `Prefix hover`, for the name, you get
+```
 HP: <your hearts>
 Mode: <your gamemode>
-``` 
+```
 and if someone clicks on the name, `/msg <the name of the clicked player>` will appear in his chat box, fox the suffix you will get `Suffix hover` when hovering it 
