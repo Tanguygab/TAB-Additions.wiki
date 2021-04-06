@@ -84,6 +84,7 @@ White: `1105851698`
 Yellow: `1307755006`  
 
 ## Yes, I know, I should finish this wiki ;-;
+```yml
 layout-characters:
   - "❤"
   - "⭐"
@@ -132,3 +133,4 @@ layout-characters:
   - "⋘"
   - "✉"
   - "©"
+```
