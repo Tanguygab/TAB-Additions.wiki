@@ -83,7 +83,7 @@ Red: `1160568696`
 White: `1105851698`  
 Yellow: `1307755006`  
 
-### Yes, I know, I should finish this wiki ;-;
+## Yes, I know, I should finish this wiki ;-;
 layout-characters:
   - "❤"
   - "⭐"
