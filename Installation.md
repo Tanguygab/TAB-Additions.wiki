@@ -1,4 +1,4 @@
-## Note: To use the [latest version](https://www.github.com/Tanguygab/TAB-Additions/releases), you must use TAB 2.8.11 pre-5 or above. You can find TAB's pre-releases [here](https://www.github.com/NEZNAMY/TAB/releases). If you still want to use TAB 2.8.10, use TAB-Additions 1.4.2
+## Note: To use the [latest version](https://www.github.com/Tanguygab/TAB-Additions/releases), you must use TAB 2.8.11 pre-17 or above. You can find TAB's pre-releases [here](https://www.github.com/NEZNAMY/TAB/releases). If you still want to use TAB 2.8.10, use TAB-Additions 1.4.2
 
 # Bukkit/Spigot
 Download TAB and TAB-Additions, then put them both in your server's plugins folder. Launch your server and you can start looking at those new config files!
