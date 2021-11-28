@@ -1,5 +1,6 @@
 * [Home/About](home)
 * [Installation](installation)
+* [Permissions](permissions)
 * [Features](features)
   * [Titles/Actionbars](actionbars-titles)
   * [Chat](chat)
