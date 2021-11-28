@@ -19,10 +19,10 @@ Then we add a `text` setting. This is what will be displayed in the chat.
 ```
 or in a more cleaner way:
 ```yml
-    text: "{%tab_chatprefix% ||Prefix hover} // prefix component
-           {%tab_customchatname%||&cHP: #FF0000%player_health_rounded%\n&aMode: #00FF00%player_gamemode%||suggest: /msg %player_name%} // name component
-           { %tab_chatsuffix%||Suffix hover}. // suffix component
-           {&8»&r %msg%||%time%||Hey %player_name%}" // msg component
+    text: "{%tab_chatprefix% ||Prefix hover} # prefix component
+           {%tab_customchatname%||&cHP: #FF0000%player_health_rounded%\n&aMode: #00FF00%player_gamemode%||suggest: /msg %player_name%} # name component
+           { %tab_chatsuffix%||Suffix hover}. # suffix component
+           {&8»&r %msg%||%time%||Hey %player_name%}" # msg component
 ```
 In this setting, you can add multiple components (the {} part) which have each of them a text, a hover message, and a suggested msg / command / copy action / url. The Format is like this: {text||hover||click action}.  
 the hover and click action are optional, you just need the text, so you can simply do like this {text}, or if you want hover as well but without click actions: {text||hover}.  
