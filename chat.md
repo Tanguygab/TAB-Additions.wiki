@@ -34,13 +34,13 @@ default-format: format2
 chat-formats:
   format2:
     condition: "%health%>=15"
-    if-condition-not-met: format2
+    if-condition-not-met: format1
     text: "..."
   format1:
     text: "..."
 ```
 Here, the `format2` format is set in `default-format`, which means it will be checked first.
-Its condition is `%health%>=15`, which means that if the player has than 7.5 hearts or more, he will use the format `format2`. If the condition isn't met, the chat format specified in `if-condition-not-met` is used, in this case, `format2`.
+Its condition is `%health%>=15`, which means that if the player has than 7.5 hearts or more, he will use the format `format2`. If the condition isn't met, the chat format specified in `if-condition-not-met` is used, in this case, `format1`.
 
 Example:
 Tanguygab: %health% returns 20 -> Tanguygab uses `format2`
