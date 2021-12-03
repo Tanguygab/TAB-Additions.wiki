@@ -4,4 +4,3 @@
 * [Features](features)
   * [Titles/Actionbars](actionbars-titles)
   * [Chat](chat)
-  * [Layouts](layouts)
