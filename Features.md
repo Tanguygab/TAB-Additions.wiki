@@ -51,7 +51,7 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 `Note 1:` Set to 0 to disable the feature.  
 `Note 2:` **Bukkit only**  
 
-## :green_circle: Real Fake Players
+## :yellow_circle: Real Fake Players
 `Description:` You can add fake players in the tablist. You can define the fake player's display name, latency (ping bar), skin, prefix, suffix and group. The group will be used to take the tabprefix and tabsuffix from TAB's config and apply them to the fakeplayer
 `Note 1:` If you define a prefix and suffix to the fake player, they will override the properties taken from the group.
 `Note 2:` This feature isn't compatible with the Layout feature
