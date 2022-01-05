@@ -34,11 +34,6 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 `Description` Register placeholders for PlaceholderAPI  
 `Usage:` %tabadditions_tag_visible% (returns yes/no if nametag is visible or not)
 
-## :green_circle: Organized Playerlist/Layout
-`Description:` Adds fake players in your tablist which you can customize with custom text and heads!  
-`Usage:` Set `features.layout: true` in your config then start configuring your layouts.yml file! [More info](layouts)  
-`Note:` This feature is only available if the premium version of TAB is loaded, it won't work otherwise. I chose to do that because NEZ also wanted to do it but for premium users, and I think he deserves to be supported like he provide support for you =)
-
 ## :green_circle: Nametag In Range
 `Description:` Define the amount of blocks needed to show players' nametags.  
 `Usage:` Set `features.nametag-in-range: #` in your config with # being a number.  
