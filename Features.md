@@ -32,7 +32,11 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 
 ## :green_circle: Placeholders
 `Description` Register placeholders for PlaceholderAPI  
-`Usage:` %tabadditions_tag_visible% (returns yes/no if nametag is visible or not)
+`Usage:` 
+- `%tabadditions_tag_visible%`: returns `true` if nametag is visible or `false`
+- `%tabadditions_chat_mentions%`: returns `On` if chat mentions are enabled or `Off`
+- `%tabadditions_chat_messages%`: returns `On` if private chat messages are enabled or `Off`
+- `%tabadditions_chat_socialspy%`: returns `On` if socialspy is enabled or `Off` 
 
 ## :green_circle: Nametag In Range
 `Description:` Define the amount of blocks needed to show players' nametags.  
@@ -51,6 +55,3 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 `Note 1:` If you define a prefix and suffix to the fake player, they will override the properties taken from the group.
 `Note 2:` This feature isn't compatible with the Layout feature
 
-## :green_circle: TAB's PAPI placeholders on Bungee
-Usage: Install TAB and TAB-Additions on BungeeCord, then put the modified version of the BukkitBridge on your Spigot servers (you can find it in the files of the 1.4.3 release of my addon) then you can use %btab_...%
-Note: Obviously, as there is no Unlimited Nametag Mode on Bungee yet, %btab_ntpreview% will always return Disabled
