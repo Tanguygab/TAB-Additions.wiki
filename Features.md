@@ -30,14 +30,6 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 `Description:` Customize your players' chat messages !  
 `Usage:` Set `features.chat: true` in your config.  
 
-## :green_circle: Placeholders
-`Description` Register placeholders for PlaceholderAPI  
-`Usage:` 
-- `%tabadditions_tag_visible%`: returns `true` if nametag is visible or `false`
-- `%tabadditions_chat_mentions%`: returns `On` if chat mentions are enabled or `Off`
-- `%tabadditions_chat_messages%`: returns `On` if private chat messages are enabled or `Off`
-- `%tabadditions_chat_socialspy%`: returns `On` if socialspy is enabled or `Off` 
-
 ## :green_circle: Nametag In Range
 `Description:` Define the amount of blocks needed to show players' nametags.  
 `Usage:` Set `features.nametag-in-range: #` in your config with # being a number.  
@@ -49,9 +41,3 @@ You can also check their status on [my Trello board](https://trello.com/b/D1wEzw
 `Usage:` Set `features.tablist-names-radius: #` in your config with # being a number.  
 `Note 1:` Set to 0 to disable the feature.  
 `Note 2:` **Bukkit only**  
-
-## :yellow_circle: Real Fake Players
-`Description:` You can add fake players in the tablist. You can define the fake player's display name, latency (ping bar), skin, prefix, suffix and group. The group will be used to take the tabprefix and tabsuffix from TAB's config and apply them to the fakeplayer
-`Note 1:` If you define a prefix and suffix to the fake player, they will override the properties taken from the group.
-`Note 2:` This feature isn't compatible with the Layout feature
-
