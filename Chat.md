@@ -1,8 +1,5 @@
-# Chat
-
 ## Enabling
-First, enable the feature in the main config.yml file
-
+First, enable the feature in your chat.yml
 ## Creating
 In your chat.yml file, you have `default-format` for the first chat which will try to be used for players. More info in the Displaying part.
 You then have the `chat-formats` section. This is where you define all your chat formats.
