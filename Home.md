@@ -1,1 +1,1 @@
-Hi 👋 $${\color{red}test}$$
+Hi 👋
